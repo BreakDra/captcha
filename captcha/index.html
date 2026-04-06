@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>3x3 Image CAPTCHA Demo</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="captcha" role="region" aria-label="CAPTCHA chọn ảnh">
+    <div class="instruction" id="instr">Chọn tất cả ảnh có <strong>Sơn ngu</strong></div>
+
+    <div class="grid" id="grid" tabindex="0" aria-describedby="instr">
+      <div class="cell" data-index="0" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 1">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="1" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 2">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="2" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 3">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="3" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 4">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="4" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 5">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="5" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 6">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="6" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 7">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="7" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 8">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+      <div class="cell" data-index="8" tabindex="0">
+        <img src="NHỒI ẢNH VẢO ĐÂY" alt="ảnh 9">
+        <div class="checkbox" aria-hidden="true">✓</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="refresh" class="secondary">Làm mới</button>
+      <div>
+        <button id="submit">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
